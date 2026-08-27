@@ -1,0 +1,23 @@
+[package]
+name = "vein"
+version = "1.0.0"
+authors = ["Vein contributors"]
+license = "MIT"
+
+[addresses]
+vein = "_"
+# Replace with the published dVRF interface address for the target network.
+supra_vrf = "0x2d81fe0c713f33a3bbcd6a4789c92a0a98aedfa4291bebab2047de5ed8bb83c3"
+
+[dependencies]
+AptosFramework = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework", rev = "mainnet" }
+MoveStdlib = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/move-stdlib", rev = "mainnet" }
+
+[dev-addresses]
+vein = "0x51ed"
+
+# Network notes:
+# - Supra testnet chain id 6, RPC https://rpc-testnet.supra.com
+# - Supra mainnet chain id 8, RPC https://rpc-mainnet.supra.com
+# - Native coin type: 0x1::supra_coin::SupraCoin
+# - dVRF interface: https://github.com/Entropy-Foundation/vrf-interface (subdir supra/testnet or supra/mainnet)
